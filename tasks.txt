@@ -1,0 +1,18 @@
+Modelar base de datos:
+
+- Diagrama entidad relacion
+- Crear seeders datos de prueba
+
+
+ Implementar autenticacion y autorizacion:
+
+- Implementar JWT
+- Perfiles admin, user
+- Proteger rutas segun roles
+
+
+Implementar un WebSockets: 
+
+- Registrar eventos cuando se creen nuevos productos/categorias
+- Actualizaciones de productos/categorias
+- Eliminacion de productos/categorias 

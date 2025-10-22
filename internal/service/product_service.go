@@ -1,8 +1,8 @@
 package service
 
 import (
-	"bsmart-api/internal/model"
-	"bsmart-api/internal/store"
+	"github.com/PatEche/BSMART-API/internal/model"
+	"github.com/PatEche/BSMART-API/internal/store"
 )
 
 type Service struct {

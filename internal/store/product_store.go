@@ -1,8 +1,9 @@
 package store
 
 import (
-	"bsmart-api/internal/model"
 	"database/sql"
+
+	"github.com/PatEche/BSMART-API/internal/model"
 )
 
 type Store interface {
@@ -97,7 +98,7 @@ func (s *store) Delete(id int) error {
 
 	q := `DELETE FROM products WHERE ID = $  `
 
-	_, err := s.db.Exec(q)
+	_, err := s.db.Exec(q, id)
 	if err != nil {
 		return err
 	}

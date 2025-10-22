@@ -1,12 +1,13 @@
 package transport
 
 import (
-	"bsmart-api/internal/model"
-	"bsmart-api/internal/service"
 	"encoding/json"
 	"net/http"
 	"strconv"
 	"strings"
+
+	"github.com/PatEche/BSMART-API/internal/model"
+	"github.com/PatEche/BSMART-API/internal/service"
 )
 
 type ProductHandler struct {
